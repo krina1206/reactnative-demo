@@ -1,0 +1,23 @@
+# This is the master ignore for all projects in this directory
+
+# Node modules
+node_modules/
+
+# Secrets & Environment variables
+.env
+.env.*
+.idea/
+.vscode/
+
+# Project-specific builds (Android/iOS)
+build/
+android/.gradle/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
