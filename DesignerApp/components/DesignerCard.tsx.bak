@@ -1,0 +1,120 @@
+import React from 'react';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+
+export interface Designer {
+  id: number;
+  name: string;
+  location: string;
+  specialization: string;
+  rating: number;
+}
+
+interface DesignerCardProps {
+  designer: Designer;
+  onPress?: () => void;
+}
+
+const DesignerCard: React.FC<DesignerCardProps> = ({ designer, onPress }) => {
+  return (
+    <TouchableOpacity 
+      activeOpacity={0.7} 
+      style={styles.card} 
+      onPress={onPress}
+    >
+      <View style={styles.header}>
+        <Text style={styles.name}>{designer.name}</Text>
+        <View style={styles.ratingContainer}>
+          <Text style={styles.ratingText}>⭐ {designer.rating.toFixed(1)}</Text>
+        </View>
+      </View>
+      
+      <Text style={styles.specialization}>{designer.specialization}</Text>
+      
+      <View style={styles.footer}>
+        <View style={styles.locationContainer}>
+          <Text style={styles.locationText}>📍 {designer.location}</Text>
+        </View>
+        <View style={styles.badge}>
+          <Text style={styles.badgeText}>Verified</Text>
+        </View>
+      </View>
+    </TouchableOpacity>
+  );
+};
+
+const styles = StyleSheet.create({
+  card: {
+    backgroundColor: '#ffffff',
+    borderRadius: 20,
+    padding: 20,
+    marginBottom: 16,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.1,
+    shadowRadius: 12,
+    elevation: 6,
+    borderWidth: 1,
+    borderColor: '#f0f0f0',
+  },
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 8,
+  },
+  name: {
+    fontSize: 20,
+    fontWeight: '800',
+    color: '#1a1a1a',
+    letterSpacing: -0.5,
+  },
+  ratingContainer: {
+    backgroundColor: '#FFF9E6',
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: 12,
+  },
+  ratingText: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: '#FFB800',
+  },
+  specialization: {
+    fontSize: 15,
+    color: '#666',
+    marginBottom: 16,
+    fontWeight: '500',
+    fontStyle: 'italic',
+  },
+  footer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    borderTopWidth: 1,
+    borderTopColor: '#f5f5f5',
+    paddingTop: 14,
+  },
+  locationContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  locationText: {
+    fontSize: 14,
+    color: '#888',
+    fontWeight: '500',
+  },
+  badge: {
+    backgroundColor: '#E8F5E9',
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 8,
+  },
+  badgeText: {
+    fontSize: 11,
+    color: '#2E7D32',
+    fontWeight: '700',
+    textTransform: 'uppercase',
+  },
+});
+
+export default DesignerCard;

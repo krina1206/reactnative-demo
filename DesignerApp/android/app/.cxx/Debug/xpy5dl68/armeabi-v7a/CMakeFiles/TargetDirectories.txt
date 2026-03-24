@@ -1,0 +1,12 @@
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/CMakeFiles/appmodules.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/AsyncStorageSpec_autolinked_build/CMakeFiles/react_codegen_AsyncStorageSpec.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/AsyncStorageSpec_autolinked_build/CMakeFiles/edit_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/AsyncStorageSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+D:/react native/DesignerApp/android/app/.cxx/Debug/xpy5dl68/armeabi-v7a/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir
